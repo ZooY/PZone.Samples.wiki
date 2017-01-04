@@ -3,3 +3,7 @@
     * MVC 5
       * [Identity without EF](https://github.com/ZooY/PZone.Samples/tree/master/Web/MVC/MVC%205/Identity%20without%20EF) - Пример реализации авторизации в MVC 5 без использования штатной базы данных и Entity Framework. Подробное описание [тут](http://www.pzone.ru/web/asp-net/mvc5-identity-without-ef/).
       * [Identity without EF Ext Login](https://github.com/ZooY/PZone.Samples/tree/master/Web/MVC/MVC%205/Identity%20without%20EF%20Ext%20Login) - Пример реализации авторизации в MVC 5 без использования штатной базы данных и Entity Framework, а также с проверкой соответствия логина/пароля с помощью внешнего сервиса.
+
+* MS CRM 
+  * MS CRM 2016 
+    * [Discovery Service Connection](https://github.com/ZooY/PZone.Samples/tree/master/MS%20CRM/MS%20CRM%202016/Discovery%20Service%20Connection) - Пример настройки подключения к сервису обнаружения (Discovery Service) в Microsoft Dynamics CRM 2016.
