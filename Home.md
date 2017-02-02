@@ -6,5 +6,5 @@
 * MS CRM 
   * MS CRM 2016 
     * [Create Annotation](https://github.com/ZooY/PZone.Samples/tree/master/MS%20CRM/MS%20CRM%202016/Create%20Annotation) - Пример создания примечания, в том числе с вложением.
-    * [Entity Metadata](https://github.com/ZooY/PZone.Samples/tree/master/MS%20CRM/MS%20CRM%202016/Entity%20Metadata) - Пример получения метаданных сущностей CRM.
     * [Discovery Service Connection](https://github.com/ZooY/PZone.Samples/tree/master/MS%20CRM/MS%20CRM%202016/Discovery%20Service%20Connection) - Пример настройки подключения к сервису обнаружения (Discovery Service) в Microsoft Dynamics CRM 2016.
+    * [Entity Metadata](https://github.com/ZooY/PZone.Samples/tree/master/MS%20CRM/MS%20CRM%202016/Entity%20Metadata) - Пример получения метаданных сущностей CRM.
