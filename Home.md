@@ -1,3 +1,5 @@
+* Files
+  * [File to Base64 String](https://github.com/ZooY/PZone.Samples/tree/master/Files/File%20to%20Base64%20String) - Пример преобразования файла в строку Base64.
 * Web
   * MVC
     * MVC 5
