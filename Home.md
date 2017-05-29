@@ -1,5 +1,8 @@
 * **Files**
   * [File to Base64 String](https://github.com/ZooY/PZone.Samples/tree/master/Files/File%20to%20Base64%20String) - Пример преобразования файла в строку Base64.
+* **DB**
+  * MySQL
+    * [MySQL Connection](https://github.com/ZooY/PZone.Samples/tree/master/MySQL%20Connection) - Пример подключения и выполнения запроса к базе данных MySQL с помощью c#. Подробное описание [тут](http://www.pzone.ru/develop/databases/use-mysql/).
 * **Web**
   * MVC
     * MVC 5
